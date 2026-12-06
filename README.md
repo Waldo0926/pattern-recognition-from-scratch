@@ -95,6 +95,7 @@ Figures are written to `results/figures/`.
 ```text
 pattern-recognition-from-scratch/
 ├── prlib/                  # NumPy-first algorithm implementations
+│   ├── base.py
 │   ├── naive_bayes.py
 │   ├── perceptron.py
 │   ├── kmeans.py
